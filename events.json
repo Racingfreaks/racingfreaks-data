@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-11-16T19:51:31+00:00",
+  "generated_at": "2026-11-22T12:24:15+00:00",
   "source": "racingfreaks.de initial import",
   "stats": {
-    "total": 1321,
-    "active": 301,
-    "archived": 1020,
-    "with_url": 1321,
+    "total": 1335,
+    "active": 305,
+    "archived": 1030,
+    "with_url": 1335,
     "schema_version": 2
   },
   "tracks": {
@@ -21425,9 +21425,10 @@
       "verfuegbarkeit": "ausgebucht",
       "freie_plaetze": null,
       "letzte_pruefung": "2026-10-25T09:00:08+00:00",
-      "archiviert": false,
+      "archiviert": true,
       "letzte_volle_pruefung": "2026-10-18T08:37:30+00:00",
-      "content_hash": "bfba09f9b681fdab804a891f667ffc84092da776badfca7c4f0d412cbf75cbe8"
+      "content_hash": "bfba09f9b681fdab804a891f667ffc84092da776badfca7c4f0d412cbf75cbe8",
+      "archiv_grund": "vergangen (auto)"
     },
     {
       "veranstalter": "Hafeneger Renntrainings",
@@ -21503,14 +21504,15 @@
       "verfuegbarkeit": "warteliste",
       "freie_plaetze": 0,
       "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "archiviert": false,
+      "archiviert": true,
       "letzte_volle_pruefung": "2026-10-25T09:00:18+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
       "listen_stand": "2026-11-16T19:49:07+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
-      ]
+      ],
+      "archiv_grund": "vergangen (auto)"
     },
     {
       "veranstalter": "Speer Racing",
@@ -21612,11 +21614,11 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:00:27+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -21804,11 +21806,10 @@
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
       "letzte_pruefung": "2026-10-25T09:00:42+00:00",
-      "archiviert": false,
+      "archiviert": true,
       "letzte_volle_pruefung": "2026-10-25T09:00:42+00:00",
       "content_hash": "7c783552bd7de616a22dc223e3f720cd4cd94e3b83174b9c1540d04240a17d3d",
-      "listen_fehlt": 2,
-      "listen_fehlt_seit": "2026-11-16"
+      "archiv_grund": "Beim Veranstalter nicht mehr gelistet (Listen-Abgleich 2026-11-22)"
     },
     {
       "veranstalter": "Rehm race days",
@@ -21829,11 +21830,11 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:00:51+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -21858,11 +21859,11 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:01:00+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -21886,7 +21887,7 @@
       ],
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "url_history": [
         {
@@ -21898,7 +21899,7 @@
       ],
       "letzte_volle_pruefung": "2026-10-18T08:38:19+00:00",
       "content_hash": "9266f4fdd84910c54be246ab8cead8f9a60b2ac4db86795bc212453690879587",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -21920,11 +21921,11 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:01:11+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -21976,10 +21977,10 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:24:01+00:00",
       "archiviert": false,
-      "letzte_volle_pruefung": "2026-11-15T11:47:46+00:00",
-      "content_hash": "47a4718de7c8225176d6695d2eea01b0983eca6a4b952833ea12369b90dc76ee",
+      "letzte_volle_pruefung": "2026-11-22T12:24:01+00:00",
+      "content_hash": "9cbfe2e20c411c1bcd9b9b80c2846c1ebe949d5399f5664e97f611b8e9026ebd",
       "listen_stand": "2026-11-16T19:49:07+00:00",
       "listen_felder": [
         "preis",
@@ -22005,7 +22006,7 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-15T11:47:48+00:00",
+      "letzte_pruefung": "2026-11-22T12:24:03+00:00",
       "archiviert": false,
       "url_history": [
         {
@@ -22015,8 +22016,8 @@
           "via": "excel_sync"
         }
       ],
-      "letzte_volle_pruefung": "2026-11-15T11:47:48+00:00",
-      "content_hash": "2b8c16351d390b848b79e007e38c7ab89ece0889d250c0383bf3250a15f828f1"
+      "letzte_volle_pruefung": "2026-11-22T12:24:03+00:00",
+      "content_hash": "ea0e6fc9128333cb57862f276dd551fdc35989982c77fe404e90ce7ee9ddf5b8"
     },
     {
       "veranstalter": "Rehm race days",
@@ -22037,11 +22038,11 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:01:25+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -22066,7 +22067,7 @@
       ],
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "url_history": [
         {
@@ -22078,7 +22079,7 @@
       ],
       "letzte_volle_pruefung": "2026-10-18T08:38:43+00:00",
       "content_hash": "7255bf2085e6b731dbd103330dbb6f6bbdb4470c67f7b6dd4072a4bc74600703",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -22266,11 +22267,10 @@
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
       "letzte_pruefung": "2026-10-25T09:01:33+00:00",
-      "archiviert": false,
+      "archiviert": true,
       "letzte_volle_pruefung": "2026-10-25T09:01:33+00:00",
       "content_hash": "e05224ff082e6335b6e8903eb491050737a47a2ebef512029c78c32bdd25a9e4",
-      "listen_fehlt": 2,
-      "listen_fehlt_seit": "2026-11-16"
+      "archiv_grund": "Beim Veranstalter nicht mehr gelistet (Listen-Abgleich 2026-11-22)"
     },
     {
       "veranstalter": "No Limits Trackdays",
@@ -22600,11 +22600,11 @@
       "id": 988,
       "verfuegbarkeit": "ausgebucht",
       "freie_plaetze": 0,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:01:50+00:00",
       "content_hash": "e05224ff082e6335b6e8903eb491050737a47a2ebef512029c78c32bdd25a9e4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -23436,11 +23436,10 @@
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
       "letzte_pruefung": "2026-10-25T09:02:00+00:00",
-      "archiviert": false,
+      "archiviert": true,
       "letzte_volle_pruefung": "2026-10-25T09:02:00+00:00",
       "content_hash": "7c783552bd7de616a22dc223e3f720cd4cd94e3b83174b9c1540d04240a17d3d",
-      "listen_fehlt": 2,
-      "listen_fehlt_seit": "2026-11-16"
+      "archiv_grund": "Beim Veranstalter nicht mehr gelistet (Listen-Abgleich 2026-11-22)"
     },
     {
       "veranstalter": "MOTORRAID",
@@ -23461,11 +23460,11 @@
       "id": 1030,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:02:09+00:00",
       "content_hash": "11f0a278cf026860122e2a26b9e9dde60732e6e1f74f101c5ee276bdaae981e7",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -24531,7 +24530,7 @@
       "id": 1074,
       "verfuegbarkeit": "wenige",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:02:20+00:00",
       "content_hash": "3be42be8b52dd283bb34cccf92f3c3e4805cfb88be87b644bc1113a5d2661295",
@@ -24543,9 +24542,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
-        "preis",
         "verfuegbarkeit"
       ]
     },
@@ -24568,7 +24566,7 @@
       "id": 1075,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:02:25+00:00",
       "content_hash": "3be42be8b52dd283bb34cccf92f3c3e4805cfb88be87b644bc1113a5d2661295",
@@ -24580,7 +24578,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -24598,14 +24596,14 @@
       "level": "Alle",
       "url": "https://www.bike-promotion.com/de/events/overview#2253",
       "tage": 3,
-      "preis": 263,
+      "preis": 273,
       "leistungen": [
         "Strecke"
       ],
       "id": 1076,
       "verfuegbarkeit": "ausgebucht",
       "freie_plaetze": 0,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:02:30+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
@@ -24617,7 +24615,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -24642,7 +24640,7 @@
       "id": 1077,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:02:36+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
@@ -24654,7 +24652,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25669,7 +25667,7 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:06:53+00:00",
       "content_hash": "636ef03a9ab0b1a9c341276200874352a14da33a99d6acc4ad59eb16828f679f",
@@ -25681,7 +25679,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25707,7 +25705,7 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:06:56+00:00",
       "content_hash": "636ef03a9ab0b1a9c341276200874352a14da33a99d6acc4ad59eb16828f679f",
@@ -25719,7 +25717,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25745,7 +25743,7 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:07:00+00:00",
       "content_hash": "636ef03a9ab0b1a9c341276200874352a14da33a99d6acc4ad59eb16828f679f",
@@ -25757,7 +25755,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25783,7 +25781,7 @@
       ],
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "archiviert": false,
       "letzte_volle_pruefung": "2026-10-25T09:07:03+00:00",
       "content_hash": "636ef03a9ab0b1a9c341276200874352a14da33a99d6acc4ad59eb16828f679f",
@@ -25795,7 +25793,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25910,10 +25908,11 @@
       "gruppen": null,
       "leistungen": [],
       "db": null,
-      "archiviert": false,
+      "archiviert": true,
       "letzte_pruefung": "2026-10-25T09:07:07+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:07:07+00:00",
-      "content_hash": "360914af68cac33f3c5c84d3b92d0ae5de28c20297d747b12f89d30cbaa69c04"
+      "content_hash": "360914af68cac33f3c5c84d3b92d0ae5de28c20297d747b12f89d30cbaa69c04",
+      "archiv_grund": "vergangen (auto)"
     },
     {
       "id": 1140,
@@ -25933,10 +25932,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:07:22+00:00",
       "content_hash": "360914af68cac33f3c5c84d3b92d0ae5de28c20297d747b12f89d30cbaa69c04",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25960,10 +25959,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:07:27+00:00",
       "content_hash": "360914af68cac33f3c5c84d3b92d0ae5de28c20297d747b12f89d30cbaa69c04",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -25987,10 +25986,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:07:36+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -26004,7 +26003,7 @@
       "tage": 3,
       "land": "Spanien",
       "preis": 263,
-      "verfuegbarkeit": "warteliste",
+      "verfuegbarkeit": "frei",
       "freie_plaetze": 0,
       "veranstalter": "Rehm race days",
       "url": "https://www.rehmracedays.com/kalender/",
@@ -26014,10 +26013,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:07:46+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -26041,10 +26040,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:07:55+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -26114,10 +26113,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:04+00:00",
       "content_hash": "3b1725eb8ff1bfd12cfde438461ff3dd15c698cbca47181c0865192ccebd29a4",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -26368,12 +26367,11 @@
       "gruppen": null,
       "leistungen": [],
       "db": null,
-      "archiviert": false,
+      "archiviert": true,
       "letzte_pruefung": "2026-10-25T09:08:15+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:15+00:00",
       "content_hash": "7a3833ab71907a0c20bb29a196f88442c5e466b4d7e332248846f74f74e2a4b9",
-      "listen_fehlt": 2,
-      "listen_fehlt_seit": "2026-11-16"
+      "archiv_grund": "Beim Veranstalter nicht mehr gelistet (Listen-Abgleich 2026-11-22)"
     },
     {
       "id": 1159,
@@ -26382,7 +26380,7 @@
       "ende": "2027-03-23",
       "tage": 2,
       "land": "Spanien",
-      "preis": 125,
+      "preis": 140,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "veranstalter": "MOTORRAID",
@@ -26393,10 +26391,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:26+00:00",
       "content_hash": "7a3833ab71907a0c20bb29a196f88442c5e466b4d7e332248846f74f74e2a4b9",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -26579,14 +26577,15 @@
       "gruppen": null,
       "leistungen": [],
       "db": null,
-      "archiviert": false,
+      "archiviert": true,
       "letzte_pruefung": "2026-11-16T19:49:07+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:34+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
       "listen_stand": "2026-11-16T19:49:07+00:00",
       "listen_felder": [
         "verfuegbarkeit"
-      ]
+      ],
+      "archiv_grund": "vergangen (auto)"
     },
     {
       "id": 1168,
@@ -26606,10 +26605,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:37+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26632,10 +26631,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:40+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26658,10 +26657,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:42+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26684,10 +26683,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:45+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26710,10 +26709,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:48+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26759,10 +26758,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:54+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26784,12 +26783,11 @@
       "gruppen": null,
       "leistungen": [],
       "db": null,
-      "archiviert": false,
+      "archiviert": true,
       "letzte_pruefung": "2026-10-25T09:08:58+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:08:58+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_fehlt": 2,
-      "listen_fehlt_seit": "2026-11-16"
+      "archiv_grund": "Beim Veranstalter nicht mehr gelistet (Listen-Abgleich 2026-11-22)"
     },
     {
       "id": 1176,
@@ -26809,10 +26807,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:01+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26835,10 +26833,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:05+00:00",
       "content_hash": "72ebb3ad9561196fc08684bccc823f5c9ca12e550c343d5464308dc3b45713ae",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -26906,7 +26904,7 @@
       "gruppen": null,
       "leistungen": [],
       "db": "105 dB",
-      "archiviert": false,
+      "archiviert": true,
       "letzte_pruefung": "2026-11-16T19:49:07+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:16+00:00",
       "content_hash": "3be42be8b52dd283bb34cccf92f3c3e4805cfb88be87b644bc1113a5d2661295",
@@ -26922,7 +26920,8 @@
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
-      ]
+      ],
+      "archiv_grund": "vergangen (auto)"
     },
     {
       "id": 1181,
@@ -26942,7 +26941,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:21+00:00",
       "content_hash": "3be42be8b52dd283bb34cccf92f3c3e4805cfb88be87b644bc1113a5d2661295",
       "url_history": [
@@ -26953,7 +26952,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -26977,7 +26976,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:27+00:00",
       "content_hash": "3be42be8b52dd283bb34cccf92f3c3e4805cfb88be87b644bc1113a5d2661295",
       "url_history": [
@@ -26988,7 +26987,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27001,7 +27000,7 @@
       "ende": "2027-01-19",
       "tage": 4,
       "land": "Spanien",
-      "preis": 140,
+      "preis": 154,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "veranstalter": "Bike Promotion",
@@ -27012,7 +27011,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:33+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27023,7 +27022,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27047,7 +27046,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:38+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27058,7 +27057,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27082,7 +27081,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:44+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27093,7 +27092,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27117,7 +27116,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:50+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27128,7 +27127,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27152,7 +27151,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:09:56+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27163,7 +27162,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27187,7 +27186,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:03+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27198,7 +27197,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27222,7 +27221,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:10+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27233,7 +27232,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27257,7 +27256,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:16+00:00",
       "content_hash": "f5af3e6fe64dd3acd6a11e2c4402b9b14de548c771ba74bb620eaca12451c0dc",
       "url_history": [
@@ -27268,7 +27267,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27358,10 +27357,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:21+00:00",
       "content_hash": "2692d6eb0115ae1777824405d4b4f6ac9720bbe26d13ebef7db4e040d09a6451",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27408,10 +27407,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:31+00:00",
       "content_hash": "2692d6eb0115ae1777824405d4b4f6ac9720bbe26d13ebef7db4e040d09a6451",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27481,10 +27480,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:46+00:00",
       "content_hash": "2692d6eb0115ae1777824405d4b4f6ac9720bbe26d13ebef7db4e040d09a6451",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27531,10 +27530,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-25T09:10:56+00:00",
       "content_hash": "2692d6eb0115ae1777824405d4b4f6ac9720bbe26d13ebef7db4e040d09a6451",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27581,10 +27580,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:47:54+00:00",
       "content_hash": "1d260fcd592dcab86d46f513687303a98443b31f2662d22cb71d046d6216ad79",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27631,10 +27630,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:48:05+00:00",
       "content_hash": "1d260fcd592dcab86d46f513687303a98443b31f2662d22cb71d046d6216ad79",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27681,10 +27680,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:48:16+00:00",
       "content_hash": "1d260fcd592dcab86d46f513687303a98443b31f2662d22cb71d046d6216ad79",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27823,10 +27822,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:48:48+00:00",
       "content_hash": "1d260fcd592dcab86d46f513687303a98443b31f2662d22cb71d046d6216ad79",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27873,10 +27872,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:48:58+00:00",
       "content_hash": "1d260fcd592dcab86d46f513687303a98443b31f2662d22cb71d046d6216ad79",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27900,7 +27899,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:04+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -27911,7 +27910,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27935,7 +27934,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:08+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -27946,7 +27945,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -27970,7 +27969,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:14+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -27981,7 +27980,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28005,7 +28004,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:18+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28016,7 +28015,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28030,7 +28029,7 @@
       "start": "2027-02-09",
       "ende": "2027-02-11",
       "tage": 3,
-      "preis": 243,
+      "preis": 253,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://www.bike-promotion.com/de/events/overview#2276",
@@ -28040,7 +28039,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:24+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28051,7 +28050,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28075,7 +28074,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:29+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28086,7 +28085,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28192,7 +28191,7 @@
       "start": "2026-11-17",
       "ende": "2026-11-23",
       "tage": 7,
-      "preis": 205,
+      "preis": 195,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://www.bike-promotion.com/de/events/overview#2311",
@@ -28202,7 +28201,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:34+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28213,7 +28212,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28237,7 +28236,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:39+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28248,7 +28247,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28295,7 +28294,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:50+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28306,7 +28305,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28330,7 +28329,7 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:49:56+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28341,7 +28340,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28365,7 +28364,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:02+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28376,7 +28375,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28390,7 +28389,7 @@
       "start": "2027-02-13",
       "ende": "2027-02-16",
       "tage": 4,
-      "preis": 130,
+      "preis": 140,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://www.bike-promotion.com/de/events/overview#2300",
@@ -28400,7 +28399,7 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:08+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28411,7 +28410,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28425,7 +28424,7 @@
       "start": "2027-02-27",
       "ende": "2027-02-28",
       "tage": 2,
-      "preis": 154,
+      "preis": 190,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://www.bike-promotion.com/de/events/overview#2304",
@@ -28435,7 +28434,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:14+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28446,7 +28445,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28470,7 +28469,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:19+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28481,7 +28480,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28505,7 +28504,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:25+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28516,7 +28515,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28540,10 +28539,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:33+00:00",
       "content_hash": "6534675e98134fe865f51e3bc0d90c3f2dd68dfac98cb3872750cfaa51738802",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28558,8 +28557,8 @@
       "ende": "2027-07-04",
       "tage": 2,
       "preis": 300,
-      "verfuegbarkeit": "frei",
-      "freie_plaetze": null,
+      "verfuegbarkeit": "warteliste",
+      "freie_plaetze": 0,
       "url": "https://www.speer-racing.de/alle-termine",
       "typ": "Rennstreckentraining",
       "level": "Alle",
@@ -28567,10 +28566,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:38+00:00",
       "content_hash": "1d260fcd592dcab86d46f513687303a98443b31f2662d22cb71d046d6216ad79",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28607,7 +28606,7 @@
       "start": "2027-03-31",
       "ende": "2027-04-02",
       "tage": 3,
-      "preis": 323,
+      "preis": 333,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://www.bike-promotion.com/de/events/overview#2308",
@@ -28617,7 +28616,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:48+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28628,7 +28627,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28652,7 +28651,7 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:53+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28663,7 +28662,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28687,7 +28686,7 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T08:50:58+00:00",
       "content_hash": "cc90267fd7301f051a3e641f41ed4659320aa41d0fe8b282c5893e939fb3f81a",
       "url_history": [
@@ -28698,7 +28697,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28722,7 +28721,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28732,7 +28731,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28756,7 +28755,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28766,7 +28765,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28790,7 +28789,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28800,7 +28799,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28824,7 +28823,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28834,7 +28833,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28858,7 +28857,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28868,7 +28867,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28892,7 +28891,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28902,7 +28901,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28926,7 +28925,7 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "letzte_volle_pruefung": "2026-10-18T12:00:00+00:00",
       "url_history": [
         {
@@ -28936,7 +28935,7 @@
           "via": "listen-abgleich"
         }
       ],
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -28988,8 +28987,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29021,8 +29020,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29054,8 +29053,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29087,8 +29086,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29112,8 +29111,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29136,8 +29135,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29160,8 +29159,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29184,8 +29183,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29208,8 +29207,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29232,8 +29231,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29256,8 +29255,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29280,8 +29279,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29304,8 +29303,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29328,8 +29327,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29352,8 +29351,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29376,8 +29375,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29400,8 +29399,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29424,8 +29423,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29449,8 +29448,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29494,8 +29493,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29539,8 +29538,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29584,8 +29583,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29629,8 +29628,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29662,8 +29661,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29727,8 +29726,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -29759,8 +29758,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29784,8 +29783,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29809,8 +29808,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29834,8 +29833,8 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29887,8 +29886,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29920,8 +29919,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29953,8 +29952,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -29986,8 +29985,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30019,8 +30018,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30052,8 +30051,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30085,8 +30084,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30118,8 +30117,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30151,8 +30150,8 @@
           "via": "listen-abgleich"
         }
       ],
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30176,10 +30175,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30203,10 +30202,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30230,10 +30229,10 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30257,10 +30256,10 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30284,10 +30283,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30311,10 +30310,10 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30338,10 +30337,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30365,10 +30364,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30392,10 +30391,10 @@
       "leistungen": [],
       "db": "103 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30419,10 +30418,10 @@
       "leistungen": [],
       "db": "98 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30446,10 +30445,10 @@
       "leistungen": [],
       "db": "92 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30473,10 +30472,10 @@
       "leistungen": [],
       "db": "92 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30500,10 +30499,10 @@
       "leistungen": [],
       "db": "98 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30527,10 +30526,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30554,10 +30553,10 @@
       "leistungen": [],
       "db": "92 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30581,10 +30580,10 @@
       "leistungen": [],
       "db": "92 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30608,10 +30607,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30635,10 +30634,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30662,10 +30661,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30689,10 +30688,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30716,10 +30715,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30743,10 +30742,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30770,10 +30769,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30797,10 +30796,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30824,10 +30823,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30851,10 +30850,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30878,10 +30877,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30905,10 +30904,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30932,10 +30931,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30959,10 +30958,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -30986,10 +30985,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31013,10 +31012,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31040,10 +31039,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -31066,10 +31065,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31093,10 +31092,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31120,10 +31119,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31147,10 +31146,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31174,10 +31173,10 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31201,10 +31200,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31228,10 +31227,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31255,10 +31254,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31273,8 +31272,8 @@
       "ende": "2027-05-18",
       "tage": 2,
       "preis": 225,
-      "verfuegbarkeit": "wenige",
-      "freie_plaetze": null,
+      "verfuegbarkeit": "ausgebucht",
+      "freie_plaetze": 0,
       "url": "https://crmoto.eu/en/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
@@ -31282,10 +31281,10 @@
       "leistungen": [],
       "db": "107 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31300,7 +31299,7 @@
       "ende": "2027-05-21",
       "tage": 2,
       "preis": 144,
-      "verfuegbarkeit": "frei",
+      "verfuegbarkeit": "wenige",
       "freie_plaetze": null,
       "url": "https://crmoto.eu/en/",
       "typ": "Rennstreckentraining",
@@ -31309,10 +31308,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31336,10 +31335,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31363,10 +31362,10 @@
       "leistungen": [],
       "db": "98 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31390,10 +31389,10 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31417,10 +31416,10 @@
       "leistungen": [],
       "db": "107 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31444,10 +31443,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31471,10 +31470,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31498,10 +31497,10 @@
       "leistungen": [],
       "db": "107 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31525,10 +31524,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31552,10 +31551,10 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31579,10 +31578,10 @@
       "leistungen": [],
       "db": "101 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31606,10 +31605,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31633,10 +31632,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31660,10 +31659,10 @@
       "leistungen": [],
       "db": "98 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -31686,10 +31685,10 @@
       "leistungen": [],
       "db": "98 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31713,10 +31712,10 @@
       "leistungen": [],
       "db": "101 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31740,10 +31739,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31767,10 +31766,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31794,10 +31793,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31821,10 +31820,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31848,10 +31847,10 @@
       "leistungen": [],
       "db": "105 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31875,10 +31874,10 @@
       "leistungen": [],
       "db": "107 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31902,10 +31901,10 @@
       "leistungen": [],
       "db": "107 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31920,8 +31919,8 @@
       "ende": "2027-08-03",
       "tage": 2,
       "preis": 300,
-      "verfuegbarkeit": "wenige",
-      "freie_plaetze": null,
+      "verfuegbarkeit": "ausgebucht",
+      "freie_plaetze": 0,
       "url": "https://crmoto.eu/en/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
@@ -31929,10 +31928,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31956,10 +31955,10 @@
       "leistungen": [],
       "db": "101 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -31983,10 +31982,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32010,10 +32009,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32037,10 +32036,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32064,10 +32063,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32091,10 +32090,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32118,10 +32117,10 @@
       "leistungen": [],
       "db": "101 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32145,10 +32144,10 @@
       "leistungen": [],
       "db": "98 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -32171,10 +32170,10 @@
       "leistungen": [],
       "db": "107 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32198,10 +32197,10 @@
       "leistungen": [],
       "db": "101 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32225,10 +32224,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32252,10 +32251,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32279,10 +32278,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32306,10 +32305,10 @@
       "leistungen": [],
       "db": "100 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32333,10 +32332,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32360,10 +32359,10 @@
       "leistungen": [],
       "db": "Kein Limit",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32387,10 +32386,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32414,10 +32413,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32431,7 +32430,7 @@
       "start": "2027-02-05",
       "ende": "2027-02-07",
       "tage": 3,
-      "preis": 93,
+      "preis": 100,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32441,10 +32440,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32468,10 +32467,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32495,10 +32494,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32522,10 +32521,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32549,10 +32548,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32566,7 +32565,7 @@
       "start": "2027-05-03",
       "ende": "2027-05-04",
       "tage": 2,
-      "preis": 115,
+      "preis": 120,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32576,10 +32575,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32593,7 +32592,7 @@
       "start": "2027-05-10",
       "ende": "2027-05-11",
       "tage": 2,
-      "preis": 220,
+      "preis": 235,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32603,10 +32602,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32620,7 +32619,7 @@
       "start": "2027-06-07",
       "ende": "2027-06-08",
       "tage": 2,
-      "preis": 220,
+      "preis": 235,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32630,10 +32629,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32647,7 +32646,7 @@
       "start": "2027-06-11",
       "ende": "2027-06-13",
       "tage": 3,
-      "preis": 123,
+      "preis": 130,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32657,10 +32656,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32674,7 +32673,7 @@
       "start": "2027-06-25",
       "ende": "2027-06-27",
       "tage": 3,
-      "preis": 140,
+      "preis": 150,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32684,10 +32683,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32701,7 +32700,7 @@
       "start": "2027-07-02",
       "ende": "2027-07-04",
       "tage": 3,
-      "preis": 220,
+      "preis": 236,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32711,10 +32710,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32738,10 +32737,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32755,7 +32754,7 @@
       "start": "2027-09-03",
       "ende": "2027-09-05",
       "tage": 3,
-      "preis": 140,
+      "preis": 150,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32765,10 +32764,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32782,7 +32781,7 @@
       "start": "2027-09-13",
       "ende": "2027-09-14",
       "tage": 2,
-      "preis": 205,
+      "preis": 220,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32792,10 +32791,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32819,10 +32818,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32846,10 +32845,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32873,10 +32872,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32890,7 +32889,7 @@
       "start": "2027-11-12",
       "ende": "2027-11-14",
       "tage": 3,
-      "preis": 183,
+      "preis": 196,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
       "url": "https://mrr.bike/",
@@ -32900,10 +32899,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -32927,10 +32926,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -32953,10 +32952,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -32979,10 +32978,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33005,10 +33004,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33031,10 +33030,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33057,10 +33056,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33083,10 +33082,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33109,10 +33108,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33135,10 +33134,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33161,10 +33160,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33187,10 +33186,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33213,10 +33212,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33239,10 +33238,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33265,10 +33264,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33291,10 +33290,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33317,10 +33316,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33343,10 +33342,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33369,10 +33368,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33395,10 +33394,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33414,20 +33413,25 @@
       "preis": 200,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/gross-doelln-2/event-date/365/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": [
-        "preis",
-        "verfuegbarkeit"
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/gross-doelln-2/event-date/365/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
       ]
     },
     {
@@ -33441,20 +33445,25 @@
       "preis": 200,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/gross-doelln-2/event-date/366/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": [
-        "preis",
-        "verfuegbarkeit"
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/gross-doelln-2/event-date/366/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
       ]
     },
     {
@@ -33468,20 +33477,25 @@
       "preis": 188,
       "verfuegbarkeit": "frei",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/gross-doelln-2/event-date/367/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": [
-        "preis",
-        "verfuegbarkeit"
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/gross-doelln-2/event-date/367/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
       ]
     },
     {
@@ -33495,18 +33509,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/lausitzring/event-date/373/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/lausitzring/event-date/373/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1429,
@@ -33519,18 +33541,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/tor-poznan/event-date/379/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/tor-poznan/event-date/379/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1430,
@@ -33543,18 +33573,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/gross-doelln-2/event-date/368/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/gross-doelln-2/event-date/368/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1431,
@@ -33567,18 +33605,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/kurventraining-most/event-date/385/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/kurventraining-most/event-date/385/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1432,
@@ -33591,18 +33637,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/tor-poznan/event-date/381/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/tor-poznan/event-date/381/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1433,
@@ -33615,18 +33669,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/kurventraining-oschersleben/event-date/382/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/kurventraining-oschersleben/event-date/382/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1434,
@@ -33639,18 +33701,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/kurventraining-oschersleben/event-date/383/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/kurventraining-oschersleben/event-date/383/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1435,
@@ -33663,18 +33733,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/gross-doelln-2/event-date/369/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/gross-doelln-2/event-date/369/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1436,
@@ -33687,18 +33765,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/tor-poznan/event-date/380/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/tor-poznan/event-date/380/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1437,
@@ -33711,18 +33797,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/kurventraining-most/event-date/386/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/kurventraining-most/event-date/386/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1438,
@@ -33735,18 +33829,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/bruenn/event-date/387/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/bruenn/event-date/387/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1439,
@@ -33759,18 +33861,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/kurventraining-spreewaldring/event-date/384/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/kurventraining-spreewaldring/event-date/384/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1440,
@@ -33783,18 +33893,26 @@
       "preis": null,
       "verfuegbarkeit": "unbekannt",
       "freie_plaetze": null,
-      "url": "https://www.motomonster.de/tour/gross-doelln-2/event-date/370/",
+      "url": "https://www.motomonster.de/trainings/termine/",
       "typ": "Rennstreckentraining",
       "level": "Alle",
       "gruppen": null,
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
-      "listen_felder": []
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [],
+      "url_history": [
+        {
+          "old": "https://www.motomonster.de/tour/gross-doelln-2/event-date/370/",
+          "new": "https://www.motomonster.de/trainings/termine/",
+          "at": "2026-11-22T12:18:49+00:00",
+          "via": "listen-abgleich"
+        }
+      ]
     },
     {
       "id": 1441,
@@ -33814,10 +33932,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -33841,10 +33959,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -33868,10 +33986,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -33895,10 +34013,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "verfuegbarkeit"
       ]
@@ -33921,10 +34039,10 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -33948,10 +34066,10 @@
       "leistungen": [],
       "db": "102 dB",
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -33975,10 +34093,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34002,10 +34120,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34029,10 +34147,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34056,10 +34174,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34083,10 +34201,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34110,10 +34228,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34137,10 +34255,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34164,10 +34282,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34191,10 +34309,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34218,10 +34336,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": [
         "preis",
         "verfuegbarkeit"
@@ -34491,10 +34609,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -34515,10 +34633,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -34539,10 +34657,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -34563,10 +34681,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -34587,10 +34705,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -34611,10 +34729,10 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
     },
     {
@@ -34635,24 +34753,384 @@
       "leistungen": [],
       "db": null,
       "archiviert": false,
-      "letzte_pruefung": "2026-11-16T19:49:07+00:00",
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
       "added_via": "listen-abgleich",
       "added_at": "2026-11-16T19:06:05+00:00",
-      "listen_stand": "2026-11-16T19:49:07+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
       "listen_felder": []
+    },
+    {
+      "id": 1474,
+      "veranstalter": "Speer Racing",
+      "strecke": "Mugello",
+      "land": "Italien",
+      "start": "2027-07-02",
+      "ende": "2027-07-04",
+      "tage": 3,
+      "preis": 333,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.speer-racing.de/alle-termine",
+      "typ": "Sportfahrertraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "preis",
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1475,
+      "veranstalter": "Speer Racing",
+      "strecke": "Mugello",
+      "land": "Italien",
+      "start": "2027-09-10",
+      "ende": "2027-09-12",
+      "tage": 3,
+      "preis": 333,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.speer-racing.de/alle-termine",
+      "typ": "Sportfahrertraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "preis",
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1476,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Aragón",
+      "land": "Spanien",
+      "start": "2027-04-19",
+      "ende": "2027-04-21",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1477,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Valencia",
+      "land": "Spanien",
+      "start": "2027-05-03",
+      "ende": "2027-05-05",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1478,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Misano",
+      "land": "Italien",
+      "start": "2027-05-14",
+      "ende": "2027-05-16",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1479,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Dijon-Prenois",
+      "land": "Frankreich",
+      "start": "2027-07-19",
+      "ende": "2027-07-20",
+      "tage": 2,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1480,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Le Mans (Bugatti)",
+      "land": "Frankreich",
+      "start": "2027-07-22",
+      "ende": "2027-07-23",
+      "tage": 2,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1481,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Mugello",
+      "land": "Italien",
+      "start": "2027-08-02",
+      "ende": "2027-08-04",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1482,
+      "veranstalter": "No Limits Trackdays",
+      "strecke": "Assen",
+      "land": "Niederlande",
+      "start": "2027-08-30",
+      "ende": "2027-08-31",
+      "tage": 2,
+      "preis": null,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://www.nolimitstrackdays.com/euro-track-days",
+      "typ": "Euro Trackdays",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1483,
+      "veranstalter": "MotoMonster",
+      "strecke": "Groß Dölln",
+      "land": "Deutschland",
+      "start": "2027-05-15",
+      "ende": "2027-05-17",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "unbekannt",
+      "freie_plaetze": null,
+      "url": "https://www.motomonster.de/trainings/termine/",
+      "typ": "Rennstreckentraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": []
+    },
+    {
+      "id": 1484,
+      "veranstalter": "MotoMonster",
+      "strecke": "Most",
+      "land": "Tschechien",
+      "start": "2027-08-20",
+      "ende": "2027-08-22",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "unbekannt",
+      "freie_plaetze": null,
+      "url": "https://www.motomonster.de/trainings/termine/",
+      "typ": "Rennstreckentraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": []
+    },
+    {
+      "id": 1485,
+      "veranstalter": "MotoMonster",
+      "strecke": "Brno",
+      "land": "Tschechien",
+      "start": "2027-08-27",
+      "ende": "2027-08-29",
+      "tage": 3,
+      "preis": null,
+      "verfuegbarkeit": "unbekannt",
+      "freie_plaetze": null,
+      "url": "https://www.motomonster.de/trainings/termine/",
+      "typ": "Rennstreckentraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": null,
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": []
+    },
+    {
+      "id": 1486,
+      "veranstalter": "MAXX ADRENALIN",
+      "strecke": "Oschersleben",
+      "land": "Deutschland",
+      "start": "2027-05-31",
+      "ende": "2027-06-01",
+      "tage": 2,
+      "preis": 264,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://booking.maxx-adrenalin.de/de/events/overview#2214",
+      "typ": "Rennstreckentraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": "98 dB",
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "preis",
+        "verfuegbarkeit"
+      ]
+    },
+    {
+      "id": 1487,
+      "veranstalter": "MAXX ADRENALIN",
+      "strecke": "Oschersleben",
+      "land": "Deutschland",
+      "start": "2027-06-21",
+      "ende": "2027-06-22",
+      "tage": 2,
+      "preis": 264,
+      "verfuegbarkeit": "frei",
+      "freie_plaetze": null,
+      "url": "https://booking.maxx-adrenalin.de/de/events/overview#2213",
+      "typ": "Rennstreckentraining",
+      "level": "Alle",
+      "gruppen": null,
+      "leistungen": [],
+      "db": "98 dB",
+      "archiviert": false,
+      "letzte_pruefung": "2026-11-22T12:18:49+00:00",
+      "added_via": "listen-abgleich",
+      "added_at": "2026-11-22T12:18:49+00:00",
+      "listen_stand": "2026-11-22T12:18:49+00:00",
+      "listen_felder": [
+        "preis",
+        "verfuegbarkeit"
+      ]
     }
   ],
   "migrated_at": "2026-04-26T05:45:28",
   "last_excel_sync": "2026-04-27T20:50:38Z",
   "lauf": {
-    "at": "2026-11-16T19:51:31+00:00",
+    "at": "2026-11-22T12:24:15+00:00",
     "listen": {
       "ok": [
         "Bike Promotion",
-        "Bikers Days",
         "CR Moto",
         "Gully Racing",
-        "HPS- Racing",
         "Hafeneger Renntrainings",
         "MAXX ADRENALIN",
         "MOTORRAID",
@@ -34665,30 +35143,36 @@
         "Speer Racing",
         "fast-travel.ch"
       ],
-      "fehler": {},
+      "fehler": {
+        "Bikers Days": "nicht erreichbar: URLError(TimeoutError('timed out'))",
+        "HPS- Racing": "Seite gelesen, aber keine Termine erkannt (Aufbau geändert?)"
+      },
       "verworfen": null,
-      "kommend_vorher": 299,
-      "kommend_nachher": 299,
-      "neu": 0,
-      "geaendert": 0,
-      "archiviert": 0
+      "kommend_vorher": 296,
+      "kommend_nachher": 305,
+      "neu": 14,
+      "geaendert": 23,
+      "archiviert": 5
     },
-    "listen_serien": {},
+    "listen_serien": {
+      "Bikers Days": 1,
+      "HPS- Racing": 1
+    },
     "listen_angaben": {
       "Bike Promotion": {
         "status": [
-          64,
-          64,
+          63,
+          63,
           0
         ],
         "preis": [
-          64,
-          64,
+          62,
+          63,
           0
         ],
         "link": [
-          64,
-          64,
+          63,
+          63,
           0
         ]
       },
@@ -34779,18 +35263,18 @@
       },
       "MAXX ADRENALIN": {
         "status": [
-          6,
-          6,
+          8,
+          8,
           0
         ],
         "preis": [
-          6,
-          6,
+          8,
+          8,
           0
         ],
         "link": [
-          6,
-          6,
+          8,
+          8,
           0
         ]
       },
@@ -34813,35 +35297,35 @@
       },
       "MotoMonster": {
         "status": [
-          3,
-          16,
+          0,
+          19,
           0
         ],
         "preis": [
-          3,
-          16,
+          0,
+          19,
           0
         ],
         "link": [
-          16,
-          16,
+          19,
+          19,
           0
         ]
       },
       "No Limits Trackdays": {
         "status": [
-          20,
-          20,
+          27,
+          27,
           0
         ],
         "preis": [
           0,
-          20,
+          27,
           0
         ],
         "link": [
           0,
-          20,
+          27,
           0
         ]
       },
@@ -34881,18 +35365,18 @@
       },
       "Rehm race days": {
         "status": [
-          13,
-          13,
+          12,
+          12,
           0
         ],
         "preis": [
+          11,
           12,
-          13,
           0
         ],
         "link": [
           0,
-          13,
+          12,
           0
         ]
       },
@@ -34915,50 +35399,50 @@
       },
       "Speer Racing": {
         "status": [
-          18,
-          18,
+          20,
+          20,
           0
         ],
         "preis": [
-          18,
-          18,
+          20,
+          20,
           0
         ],
         "link": [
           0,
-          18,
+          20,
           0
         ]
       },
       "fast-travel.ch": {
         "status": [
-          24,
-          24,
+          23,
+          23,
           0
         ],
         "preis": [
           0,
-          24,
+          23,
           0
         ],
         "link": [
           0,
-          24,
+          23,
           0
         ]
       }
     },
     "einzelpruefung": {
-      "zu_pruefen": 27,
-      "ok": 0,
+      "zu_pruefen": 14,
+      "ok": 2,
       "cached": 0,
-      "jsonld": 0,
-      "fehler": 27,
-      "ki_fehler": 27,
+      "jsonld": 2,
+      "fehler": 12,
+      "ki_fehler": 3,
       "ki_sperre": "Guthaben aufgebraucht"
     },
     "alarme": [
-      "KI-Schnittstelle nicht nutzbar: Guthaben aufgebraucht. 27 Prüfungen sind ausgefallen."
+      "KI-Schnittstelle nicht nutzbar: Guthaben aufgebraucht. 3 Prüfungen sind ausgefallen."
     ]
   }
 }
