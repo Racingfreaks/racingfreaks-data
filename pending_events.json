@@ -1,6 +1,6 @@
 {
-  "discovered_at": "2026-11-29T13:06:54+00:00",
-  "count": 597,
+  "discovered_at": "2026-12-06T13:03:45+00:00",
+  "count": 619,
   "events": [
     {
       "veranstalter": "Promo Racing",
@@ -50,6 +50,231 @@
     {
       "veranstalter": "Promo Racing",
       "url": "https://www.promoracing.it/en/calendar/bike.691/motorcycle-trackday-",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.692/motorcycle-track-day-▻-special-price",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.707/motorcycle-track-day-▻-special-price",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.708/motorcycle-track-day-sessions-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.709/motorcycle-track-day-sessions-final-session-▻-special-price",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.710/suzuki-tester-day-experience",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.711/motorcycle-track-day-with-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.712/motorcycle-trackdays",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.713/motorcycle-track-day-with-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.714/motorcycle-trackday-",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.715/motorcycle-trackday",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.716/motorcycle-trackday-",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.717/motorcycle-trackdays",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.718/motorcycle-trackday",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.706/motorcycle-trackdays",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.719/motorcycle-track-day-with-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.720/motorcycle-track-day-sessions-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.721/motorcycle-trackdays",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.722/motorcycle-trackday-",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.723/motorcycle-track-day-with-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.724/motorcycle-track-day-with-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.725/motorcycle-track-day-sessions-final-session",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.726/motorcycle-trackday",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.729/motorcycle-trackdays",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.727/motorcycle-trackday",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
+    },
+    {
+      "veranstalter": "Promo Racing",
+      "url": "https://www.promoracing.it/en/calendar/bike.728/motorcycle-track-day-with-final-session",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -652,6 +877,15 @@
     },
     {
       "veranstalter": "MotoTeam",
+      "url": "https://www.mototeam.eu/produkt/chambley-freifahrer-events/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.mototeam.eu/shop/"
+    },
+    {
+      "veranstalter": "MotoTeam",
       "url": "https://www.mototeam.eu/produkt/kurvenfun-spezial/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -832,6 +1066,15 @@
     },
     {
       "veranstalter": "Black Forest Speed Club",
+      "url": "https://black-forest-speed-club.de/hp2020/produkt/motorrad-rookie-training-oschersleben-31-5-1-6-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://black-forest-speed-club.de/eventkalender/"
+    },
+    {
+      "veranstalter": "Black Forest Speed Club",
       "url": "https://black-forest-speed-club.de/motorrad-trainings/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -1003,7 +1246,34 @@
     },
     {
       "veranstalter": "MRS MotoRacingSchool",
+      "url": "https://moto-racingschool.com/produkt/baden-baden-schnuppertraining-08-09-mai-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://moto-racingschool.com/shop/"
+    },
+    {
+      "veranstalter": "MRS MotoRacingSchool",
+      "url": "https://moto-racingschool.com/produkt/spreewaldring-schnuppertraining-29-30-mai-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://moto-racingschool.com/shop/"
+    },
+    {
+      "veranstalter": "MRS MotoRacingSchool",
       "url": "https://moto-racingschool.com/produkt/assen-01-02-juni-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://moto-racingschool.com/shop/"
+    },
+    {
+      "veranstalter": "MRS MotoRacingSchool",
+      "url": "https://moto-racingschool.com/produkt/baden-baden-schnuppertraining-03-04-juli-2027/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -1067,6 +1337,15 @@
     {
       "veranstalter": "MRS MotoRacingSchool",
       "url": "https://moto-racingschool.com/produkt/sachsenring-05-06-august-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://moto-racingschool.com/shop/"
+    },
+    {
+      "veranstalter": "MRS MotoRacingSchool",
+      "url": "https://moto-racingschool.com/produkt/spreewaldring-schnuppertraining-28-29-august-2027/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -1641,6 +1920,69 @@
       "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
     },
     {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/buchungsanfrage-meppen/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/wp-content/uploads/2026/12/Team-Dannhoff-Anmeldung-Auto-Event-Meppen.pdf",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/wp-content/uploads/2026/11/Zeitplan_Auto_Event_Meppen_11_Juni_2027.pdf",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/wp-content/uploads/2026/11/Haftungsverzicht-Autoevent.pdf",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/buchungsanfrage-assen-event-1/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/buchungsanfrage-assen-event-2/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
+      "veranstalter": "Team Dannhoff",
+      "url": "https://www.team-dannhoff.com/buchungsanfrage-dijon/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.team-dannhoff.com/buchung/"
+    },
+    {
       "veranstalter": "FLM Race Track Days",
       "url": "https://www.abenteuermotorrad.de/index.php/de/flm-day/flm-racetrack-days/vorbereitung-rennstrecken",
       "vorschlag_strecke": null,
@@ -1949,6 +2291,15 @@
     {
       "veranstalter": "PLÜSS MOTO SPORT",
       "url": "https://pmotosport.com/product-category/pms/page/2/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://pmotosport.com/product-category/pms/"
+    },
+    {
+      "veranstalter": "PLÜSS MOTO SPORT",
+      "url": "https://pmotosport.com/product-category/pms/page/3/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2452,7 +2803,7 @@
     },
     {
       "veranstalter": "GH-MOTO Racedays",
-      "url": "https://www.gh-moto.com/wp-content/uploads/2026/11/1010238_WU1_Zeitplan_Rijeka.pdf",
+      "url": "https://www.gh-moto.com/wp-content/uploads/2026/12/1010238_WU1_Zeitplan_Rijeka.pdf",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2722,6 +3073,15 @@
     },
     {
       "veranstalter": "Rennevents.com",
+      "url": "https://www.rennevents.com/media/files/24_05_25_05_2027_zp_bruenn.pdf",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.rennevents.com/termine-preise-anmeldung.html"
+    },
+    {
+      "veranstalter": "Rennevents.com",
       "url": "https://www.rennevents.com/media/files/30_07_01_08_2027_zp_rijeka.pdf",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -2749,151 +3109,7 @@
     },
     {
       "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/heidbergring/400/heidbergring-26.04.2026-kurventraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/padborg-park-dk/402/padborg-park-08./09.05.2026-kurventraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/heidbergring/401/heidbergring-14.06.2026-kurventraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/gross-doelln/399/gross-doelln-20./21.06.2026-kurventraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/padborg-park-dk/403/padborg-park-24./25.07.2026-kurventraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/termine/oschersleben-03.04.08.2026/404/oschersleben-03./04.08.2026-motorradtraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/gross-doelln/406/gross-doelln-ii-kurventraining-10./11.08.2026",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/padborg-park-dk/405/padborg-park-11./12.09.2026-kurventraining",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
       "url": "https://www.switch-event.de/event-vorbereitung",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/padborg-park-dk/405/padborg-park-iii-kurventraining-11./12.09.2026?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/heidbergring/400/heidbergring-i-kurventraining-26.04.2026?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/padborg-park-dk/402/padborg-park-i-kurventraining-08./09.05.2026?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/heidbergring/401/heidbergring-ii-kurventraining-14.06.2026?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/gross-doelln/399/gross-doelln-i-kurventraining-20./21.06.2026?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/padborg-park-dk/403/padborg-park-ii-kurventraining-24./25.07.2026?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/oschersleben/404/oschersleben-03./04.08.2026-motorradtraining?c=38",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.switch-event.de/termine/"
-    },
-    {
-      "veranstalter": "SWITCHevent",
-      "url": "https://www.switch-event.de/strecken/gross-doelln/406/gross-doelln-ii-motorradtraining-10./11.08.2026?c=38",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2971,24 +3187,6 @@
       "vorschlag_ende": null,
       "vorschlag_preis": null,
       "quelle_uebersicht": "https://www.sbk-tech.de/trackdays"
-    },
-    {
-      "veranstalter": "ADAC/Trainer Tom Dick Rennstrecken Training",
-      "url": "https://www.tom-dick.de/trackdays/viererpaket-3x-harzring-1x-stc-2027/",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.tom-dick.de/trackdays/"
-    },
-    {
-      "veranstalter": "ADAC/Trainer Tom Dick Rennstrecken Training",
-      "url": "https://www.tom-dick.de/trackdays/dreierpaket-4-harzring-challenge-2027/",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.tom-dick.de/trackdays/"
     },
     {
       "veranstalter": "ADAC/Trainer Tom Dick Rennstrecken Training",
@@ -3164,6 +3362,15 @@
     {
       "veranstalter": "GA Promotion",
       "url": "https://www.gapromotion.com/deutsch/tnt-rennstrecke/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.gapromotion.com/deutsch/tnt-rennstrecke/"
+    },
+    {
+      "veranstalter": "GA Promotion",
+      "url": "https://www.gapromotion.com/deutsch/tnt-rennstrecke/wintertraining-portimao/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3541,7 +3748,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17623&_wpnonce=0199b37067",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17623&_wpnonce=2666e23f2c",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3559,7 +3766,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17594&_wpnonce=0199b37067",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17594&_wpnonce=2666e23f2c",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3577,7 +3784,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17592&_wpnonce=0199b37067",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17592&_wpnonce=2666e23f2c",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3595,7 +3802,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=16777&_wpnonce=0199b37067",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=16777&_wpnonce=2666e23f2c",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3613,7 +3820,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=9542&_wpnonce=0199b37067",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=9542&_wpnonce=2666e23f2c",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3667,7 +3874,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/ueberzug-fuer-helite-trigger/",
+      "url": "https://www.race-and-fun.com/produkt/helite-gp-air/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3676,7 +3883,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/auffahrrampe-verladeschiene-klappbar/",
+      "url": "https://www.race-and-fun.com/produkt/spanngurt-tyrefix/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3685,16 +3892,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/motorradstaender-radwippe-steadystand/",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/"
-    },
-    {
-      "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/arlows-windstopper-reifenwaermerueberzug-12-zoll-pitbike-100-120/",
+      "url": "https://www.race-and-fun.com/produkt/schnelltankkanister-2/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3749,33 +3947,6 @@
     {
       "veranstalter": "Racetrck",
       "url": "https://racetrck.de/rennstreckentraining-einsteiger",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://racetrck.de/events/"
-    },
-    {
-      "veranstalter": "Racetrck",
-      "url": "https://racetrck.de/event/pitbike-training-indoor-prokart-raceland-wackersdorf-3-2",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://racetrck.de/events/"
-    },
-    {
-      "veranstalter": "Racetrck",
-      "url": "https://racetrck.de/event/pitbike-training-indoor-umkirch-6",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://racetrck.de/events/"
-    },
-    {
-      "veranstalter": "Racetrck",
-      "url": "https://racetrck.de/event/pitbike-training-indoor-rottweil-3",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3920,6 +4091,15 @@
     {
       "veranstalter": "Racetrck",
       "url": "https://racetrck.de/event/pitbike-training-indoor-rottweil-6",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://racetrck.de/events/"
+    },
+    {
+      "veranstalter": "Racetrck",
+      "url": "https://racetrck.de/event/dmv-pitbike-meisterschaft-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -4451,6 +4631,15 @@
     {
       "veranstalter": "Navas Racing Club",
       "url": "https://www.nrc.lt/en/calendar/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.nrc.lt/en/events-2/"
+    },
+    {
+      "veranstalter": "Navas Racing Club",
+      "url": "https://www.nrc.lt/en/events/250",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -5356,6 +5545,15 @@
       "vorschlag_ende": null,
       "vorschlag_preis": null,
       "quelle_uebersicht": "https://www.nrc.lt/en/events-2/"
+    },
+    {
+      "veranstalter": "Rheintal-MSC",
+      "url": "https://rheintal-msc.de/wp-content/uploads/2026/11/Teilnahmebedinung-2027-Renntraining.pdf",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://rheintal-msc.de/motorradtraining2.html"
     },
     {
       "veranstalter": "Sportfahrerwoche",
