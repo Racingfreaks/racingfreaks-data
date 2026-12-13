@@ -1,286 +1,7 @@
 {
-  "discovered_at": "2026-12-06T13:03:45+00:00",
-  "count": 619,
+  "discovered_at": "2026-12-13T19:00:51+00:00",
+  "count": 587,
   "events": [
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/car",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/info/events",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/shop",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.690/motorcycle-trackday",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.691/motorcycle-trackday-",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.692/motorcycle-track-day-▻-special-price",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.707/motorcycle-track-day-▻-special-price",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.708/motorcycle-track-day-sessions-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.709/motorcycle-track-day-sessions-final-session-▻-special-price",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.710/suzuki-tester-day-experience",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.711/motorcycle-track-day-with-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.712/motorcycle-trackdays",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.713/motorcycle-track-day-with-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.714/motorcycle-trackday-",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.715/motorcycle-trackday",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.716/motorcycle-trackday-",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.717/motorcycle-trackdays",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.718/motorcycle-trackday",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.706/motorcycle-trackdays",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.719/motorcycle-track-day-with-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.720/motorcycle-track-day-sessions-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.721/motorcycle-trackdays",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.722/motorcycle-trackday-",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.723/motorcycle-track-day-with-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.724/motorcycle-track-day-with-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.725/motorcycle-track-day-sessions-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.726/motorcycle-trackday",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.729/motorcycle-trackdays",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.727/motorcycle-trackday",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
-    {
-      "veranstalter": "Promo Racing",
-      "url": "https://www.promoracing.it/en/calendar/bike.728/motorcycle-track-day-with-final-session",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promoracing.it/en/calendar/bike"
-    },
     {
       "veranstalter": "MOTORRAD action team",
       "url": "https://event.motorpresse.de/motorrad/trainings/",
@@ -1381,6 +1102,24 @@
     },
     {
       "veranstalter": "MRS MotoRacingSchool",
+      "url": "https://moto-racingschool.com/produkt/cartagena-24-26-oktober-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://moto-racingschool.com/shop/"
+    },
+    {
+      "veranstalter": "MRS MotoRacingSchool",
+      "url": "https://moto-racingschool.com/produkt/cartagena-schnuppertraining-28-29-oktober-2027/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://moto-racingschool.com/shop/"
+    },
+    {
+      "veranstalter": "MRS MotoRacingSchool",
       "url": "https://moto-racingschool.com/produkt/soziusfahrt/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -2307,15 +2046,6 @@
       "quelle_uebersicht": "https://pmotosport.com/product-category/pms/"
     },
     {
-      "veranstalter": "PROMAX Schweiz GMBH",
-      "url": "https://www.promax-rennstrecke.com/anmeldung/gutschein-rennstreckentraining/",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.promax-rennstrecke.com/termine/"
-    },
-    {
       "veranstalter": "Uwes Schievtraining",
       "url": "https://uwesschievtraining.de/team-schievtraining/",
       "vorschlag_strecke": null,
@@ -2341,6 +2071,15 @@
       "vorschlag_ende": null,
       "vorschlag_preis": null,
       "quelle_uebersicht": "https://uwesschievtraining.de/termine/"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/carte-cadeau",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
     },
     {
       "veranstalter": "LRC Motorsport",
@@ -2416,15 +2155,6 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/ledenon-12-avril-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
       "url": "https://www.luxracingclub.com/trackdays/p/ledenon-11-avril-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -2434,61 +2164,7 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-18-19-septembre-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-13-juin-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/la-ferte-gaucher-17-18-juillet-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/clastres-7-8-aout-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/magny-cours-18-avril-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/magny-cours-14-aout-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/magny-cours-15-aout-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/ledenon-12-avril-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2506,7 +2182,7 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/clastres-8-aout-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/magny-cours-18-avril-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2515,7 +2191,16 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/clastres-7-aout-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/chenevieres-1er-mai-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/chenevieres-17-mai-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2542,7 +2227,7 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-19-septembre-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-13-juin-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2569,16 +2254,7 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/chenevieres-25-septembre-2027",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
-    },
-    {
-      "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/la-ferte-gaucher-18-juillet-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/la-ferte-gaucher-17-18-juillet-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2596,6 +2272,69 @@
     },
     {
       "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/la-ferte-gaucher-18-juillet-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/clastres-7-8-aout-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/clastres-7-aout-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/clastres-8-aout-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/magny-cours-14-aout-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/magny-cours-15-aout-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
+      "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-18-19-septembre-2027",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.luxracingclub.com/trackdays"
+    },
+    {
+      "veranstalter": "LRC Motorsport",
       "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-18-septembre-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -2605,7 +2344,7 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/chenevieres-17-mai-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/les-ecuyers-19-septembre-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -2614,7 +2353,7 @@
     },
     {
       "veranstalter": "LRC Motorsport",
-      "url": "https://www.luxracingclub.com/trackdays/p/chenevieres-1er-mai-2027",
+      "url": "https://www.luxracingclub.com/trackdays/p/chenevieres-25-septembre-2027",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3460,15 +3199,6 @@
     },
     {
       "veranstalter": "GA Promotion",
-      "url": "https://www.gapromotion.com/startseite-de/gap-motoshop-teile-online-kaufen/nachwuchsförderung-technik-und-erstzteilservice/",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.gapromotion.com/deutsch/tnt-rennstrecke/"
-    },
-    {
-      "veranstalter": "GA Promotion",
       "url": "https://www.gapromotion.com/j/shop/terms",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
@@ -3748,7 +3478,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17623&_wpnonce=2666e23f2c",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17623&_wpnonce=9e193de223",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3766,7 +3496,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17594&_wpnonce=2666e23f2c",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17594&_wpnonce=9e193de223",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3784,7 +3514,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17592&_wpnonce=2666e23f2c",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=17592&_wpnonce=9e193de223",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3802,7 +3532,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=16777&_wpnonce=2666e23f2c",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=16777&_wpnonce=9e193de223",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3820,7 +3550,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=9542&_wpnonce=2666e23f2c",
+      "url": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/?add_to_wishlist=9542&_wpnonce=9e193de223",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3874,7 +3604,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/helite-gp-air/",
+      "url": "https://www.race-and-fun.com/produkt/reifenwaermer-smart-120-17-180-200-17/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3883,7 +3613,7 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/spanngurt-tyrefix/",
+      "url": "https://www.race-and-fun.com/produkt/auffahrrampe-verladeschiene-klappbar/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3892,7 +3622,16 @@
     },
     {
       "veranstalter": "race & fun Motorradsport GmbH",
-      "url": "https://www.race-and-fun.com/produkt/schnelltankkanister-2/",
+      "url": "https://www.race-and-fun.com/produkt/helite-e-turtle/",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.race-and-fun.com/rennstrecken-und-kurventraining-fur-motorrader/"
+    },
+    {
+      "veranstalter": "race & fun Motorradsport GmbH",
+      "url": "https://www.race-and-fun.com/produkt/helite-touring-jacke/",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -3947,24 +3686,6 @@
     {
       "veranstalter": "Racetrck",
       "url": "https://racetrck.de/rennstreckentraining-einsteiger",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://racetrck.de/events/"
-    },
-    {
-      "veranstalter": "Racetrck",
-      "url": "https://racetrck.de/event/pitbike-training-indoor-oberwerrn-4",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://racetrck.de/events/"
-    },
-    {
-      "veranstalter": "Racetrck",
-      "url": "https://racetrck.de/event/pitbike-training-indoor-woerth",
       "vorschlag_strecke": null,
       "vorschlag_anfang": null,
       "vorschlag_ende": null,
@@ -4386,6 +4107,15 @@
       "quelle_uebersicht": "https://racetrck.de/events/"
     },
     {
+      "veranstalter": "Racetrck",
+      "url": "https://racetrck.de/event/rennstrecke-motorrad-rijeka-2027-09-15",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://racetrck.de/events/"
+    },
+    {
       "veranstalter": "S.T.E.I.L.-Racing",
       "url": "https://www.steil-racing.eu/motorradtrainings-2027/",
       "vorschlag_strecke": null,
@@ -4402,60 +4132,6 @@
       "vorschlag_ende": null,
       "vorschlag_preis": null,
       "quelle_uebersicht": "http://www.steil-racing.eu"
-    },
-    {
-      "veranstalter": "KÜS Motorsport München",
-      "url": "https://www.kues-muenchen.de/service/terminbestaetigung/",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.kues-muenchen.de/pannoniaring/"
-    },
-    {
-      "veranstalter": "KÜS Motorsport München",
-      "url": "https://www.kues-muenchen.de/wordpress/wp-content/uploads/2025/05/54482094833_1d04a92b35_o_klein.jpg",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.kues-muenchen.de/pannoniaring/"
-    },
-    {
-      "veranstalter": "KÜS Motorsport München",
-      "url": "https://www.kues-muenchen.de/wordpress/wp-content/uploads/2025/05/54480979957_d560a5fb68_o_klein.jpg",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.kues-muenchen.de/pannoniaring/"
-    },
-    {
-      "veranstalter": "KÜS Motorsport München",
-      "url": "https://www.kues-muenchen.de/wordpress/wp-content/uploads/2025/05/54482008789_1de1c1930e_o_klein.jpg",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.kues-muenchen.de/pannoniaring/"
-    },
-    {
-      "veranstalter": "KÜS Motorsport München",
-      "url": "https://www.kues-muenchen.de/wordpress/wp-content/uploads/2025/05/54482022999_51ed82661c_o_klein.jpg",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.kues-muenchen.de/pannoniaring/"
-    },
-    {
-      "veranstalter": "KÜS Motorsport München",
-      "url": "https://www.kues-muenchen.de/wordpress/wp-content/uploads/2025/05/54482183645_41a205f297_o_klein.jpg",
-      "vorschlag_strecke": null,
-      "vorschlag_anfang": null,
-      "vorschlag_ende": null,
-      "vorschlag_preis": null,
-      "quelle_uebersicht": "https://www.kues-muenchen.de/pannoniaring/"
     },
     {
       "veranstalter": "RSG SH e.V.",
@@ -4501,6 +4177,42 @@
       "vorschlag_ende": null,
       "vorschlag_preis": null,
       "quelle_uebersicht": "https://www.classic-endurance.de/termine/"
+    },
+    {
+      "veranstalter": "Syburger Trackdays",
+      "url": "https://www.tourenfahrer.de/motorradnews/events-szene",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.tourenfahrer.de/trackdays"
+    },
+    {
+      "veranstalter": "Syburger Trackdays",
+      "url": "https://www.tourenfahrer.de/motorradnews/events-szene/jobs",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.tourenfahrer.de/trackdays"
+    },
+    {
+      "veranstalter": "Syburger Trackdays",
+      "url": "https://www.tourenfahrer.de/motorradnews/events-szene/kennerspiel",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.tourenfahrer.de/trackdays"
+    },
+    {
+      "veranstalter": "Syburger Trackdays",
+      "url": "https://www.tourenfahrer.de/motorradnews/events-szene/motorrad-termine",
+      "vorschlag_strecke": null,
+      "vorschlag_anfang": null,
+      "vorschlag_ende": null,
+      "vorschlag_preis": null,
+      "quelle_uebersicht": "https://www.tourenfahrer.de/trackdays"
     },
     {
       "veranstalter": "team-biker",
